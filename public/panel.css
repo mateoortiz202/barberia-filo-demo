@@ -1,0 +1,43 @@
+/* panel.css — Agenda del día por barbero (línea de tiempo) */
+.panel .barra { gap: 18px; }
+.navegar { display: flex; align-items: center; gap: 8px; }
+.navegar .btn { padding: 8px 14px; }
+.navegar h1 { font-size: 30px; margin: 0 0 0 10px; text-transform: capitalize; }
+.en-vivo { margin-left: auto; color: var(--verde-wa); font-size: 13px; font-weight: 600; }
+.en-vivo.pausa { color: #8a5048; }
+
+.acceso[hidden] { display: none; }
+.acceso { max-width: 360px; margin: 12vh auto; display: grid; gap: 10px; background: var(--carbon-2); border: 1px solid var(--borde); border-radius: 18px; padding: 28px; }
+.acceso h2 { font-size: 36px; margin: 0; }
+.acceso p { margin: 0; color: var(--crema-2); }
+.acceso input { background: var(--carbon); border: 1px solid var(--borde); color: var(--crema); border-radius: 10px; padding: 12px 14px; font: 15px var(--texto); }
+
+main#contenido { padding: 20px clamp(14px, 3vw, 40px) 40px; }
+.resumen { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; margin-bottom: 16px; }
+.dato { background: var(--carbon-2); border: 1px solid var(--borde); border-radius: 14px; padding: 14px 16px; }
+.dato b { display: block; font-family: var(--titulo); font-weight: 400; font-size: 36px; line-height: 1; color: var(--laton-2); }
+.dato span { font-size: 12.5px; color: var(--crema-2); }
+.leyenda { display: flex; flex-wrap: wrap; gap: 16px; font-size: 12.5px; color: var(--crema-2); margin-bottom: 12px; }
+.leyenda i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; }
+
+/* Colores por canal */
+.c-whatsapp { background: #1f8f4e; } .c-web { background: #a8843e; } .c-formulario { background: #2f5d8f; } .c-local { background: #3a3a3a; }
+
+.agenda { display: grid; grid-template-columns: 58px repeat(var(--columnas), minmax(170px, 1fr)); background: var(--carbon-2); border: 1px solid var(--borde); border-radius: 16px; overflow: auto; position: relative; }
+.col-cabeza { position: sticky; top: 0; z-index: 2; background: var(--carbon-3); padding: 12px; border-bottom: 1px solid var(--borde); font-weight: 600; text-align: center; }
+.col-cabeza small { display: block; font-weight: 400; font-size: 12px; color: var(--crema-2); }
+.col-cabeza.libre small { color: #8a5048; }
+.horas-col, .columna { position: relative; height: calc(var(--alto) * 1px); border-right: 1px solid var(--borde); }
+.horas-col span { position: absolute; right: 8px; font-size: 11px; color: #8d8678; transform: translateY(-50%); }
+.horas-col span:first-child { transform: none; }
+.bloque.corta { padding: 2px 8px; display: flex; align-items: center; }
+.bloque.corta b { font-size: 11.5px; }
+.columna { background-image: repeating-linear-gradient(to bottom, #2a2a2a 0 1px, transparent 1px var(--hora-px)); }
+.columna.no-trabaja { background: repeating-linear-gradient(-45deg, #191919 0 10px, #1d1d1d 10px 20px); }
+.bloque { position: absolute; left: 6px; right: 6px; border-radius: 8px; padding: 4px 8px; font-size: 12px; line-height: 1.3; overflow: hidden; border-left: 3px solid #fff4; color: #fff; box-shadow: 0 2px 8px #0006; }
+.bloque b { display: block; font-size: 12.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.bloque span { color: #ffffffcc; white-space: nowrap; }
+.bloque.nueva { animation: brillo 2.4s ease-out 3; outline: 2px solid var(--laton-2); }
+@keyframes brillo { 0% { box-shadow: 0 0 0 0 #e2c48aaa; } 100% { box-shadow: 0 0 0 14px #e2c48a00; } }
+.linea-ahora { position: absolute; left: 58px; right: 0; height: 2px; background: var(--rojo); z-index: 1; pointer-events: none; }
+.linea-ahora::before { content: ""; position: absolute; left: -5px; top: -4px; width: 10px; height: 10px; border-radius: 50%; background: var(--rojo); }

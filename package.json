@@ -1,0 +1,15 @@
+{
+  "name": "demo-barberia",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Demo: barbería con asistente de IA que agenda citas por la web y por WhatsApp",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env --disable-warning=ExperimentalWarning server.mjs",
+    "test": "node --disable-warning=ExperimentalWarning --test \"pruebas/*.test.mjs\""
+  },
+  "engines": { "node": ">=22.13" },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.17.0"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "negocio": {
+    "nombre": "Barbería Filo",
+    "eslogan": "Tu corte, a tu hora.",
+    "ciudad": "Medellín",
+    "direccion": "Cra. 70 #44-21, Laureles (dirección de demostración)",
+    "whatsapp": "573000000000",
+    "pagos": "Efectivo, Nequi, Daviplata y tarjeta débito o crédito.",
+    "horario": {
+      "lunes": ["09:00", "19:00"],
+      "martes": ["09:00", "19:00"],
+      "miércoles": ["09:00", "19:00"],
+      "jueves": ["09:00", "19:00"],
+      "viernes": ["09:00", "20:00"],
+      "sábado": ["08:00", "18:00"],
+      "domingo": null
+    },
+    "politicas": {
+      "cancelacion": "Puedes cancelar o cambiar tu cita sin costo hasta 2 horas antes.",
+      "llegada": "Te esperamos máximo 10 minutos; después de eso puede que toque reprogramar.",
+      "sin_cita": "Atendemos sin cita solo si hay un espacio libre en ese momento."
+    }
+  },
+  "servicios": [
+    { "id": "corte", "nombre": "Corte clásico", "duracion": 30, "precio": 30000, "descripcion": "Tijera y máquina, lavado y peinado." },
+    { "id": "fade", "nombre": "Corte fade (degradado)", "duracion": 45, "precio": 35000, "descripcion": "Degradado a navaja o máquina, con diseño sencillo si quieres." },
+    { "id": "barba", "nombre": "Perfilado de barba", "duracion": 20, "precio": 18000, "descripcion": "Perfilado con navaja y aceite." },
+    { "id": "corte-barba", "nombre": "Corte + barba", "duracion": 60, "precio": 45000, "descripcion": "El combo completo: corte a elección y perfilado de barba." },
+    { "id": "ritual", "nombre": "Ritual de barba con toalla caliente", "duracion": 40, "precio": 32000, "descripcion": "Toalla caliente, afeitado a navaja y masaje con bálsamo." },
+    { "id": "nino", "nombre": "Corte niño (hasta 12 años)", "duracion": 30, "precio": 22000, "descripcion": "Con paciencia y sin afanes." },
+    { "id": "cejas", "nombre": "Cejas con navaja", "duracion": 15, "precio": 8000, "descripcion": "Limpieza y perfilado de cejas." }
+  ],
+  "barberos": [
+    { "id": "andres", "nombre": "Andrés", "especialidad": "Fades y diseños", "dias": ["lunes", "martes", "miércoles", "jueves", "viernes", "sábado"] },
+    { "id": "camilo", "nombre": "Camilo", "especialidad": "Barba y ritual con toalla caliente", "dias": ["martes", "miércoles", "jueves", "viernes", "sábado"] },
+    { "id": "julian", "nombre": "Julián", "especialidad": "Cortes clásicos y de niño", "dias": ["lunes", "martes", "miércoles", "jueves", "viernes"] }
+  ]
+}

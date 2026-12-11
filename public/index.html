@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="es-CO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Barbería Filo · Tu corte, a tu hora · Laureles, Medellín</title>
+<meta name="description" content="Barbería en Laureles, Medellín. Fade, corte clásico, barba con navaja y ritual con toalla caliente. Mira los cupos libres de hoy y agenda con Nico.">
+<meta property="og:title" content="Barbería Filo · Tu corte, a tu hora">
+<meta property="og:description" content="Mira los cupos libres de hoy y aparta el tuyo en un minuto. Laureles, Medellín.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#13202e">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2313202e'/%3E%3Cpath d='M9 7h14M9 7v18M9 15h10' stroke='%23f4efe6' stroke-width='3.4' stroke-linecap='round'/%3E%3Cpath d='M21 22l4-4' stroke='%23b8322a' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="pagina.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="saltar" href="#agenda">Ir a los cupos libres</a>
+
+<header class="barra" data-barra>
+  <a class="marca" href="#inicio" aria-label="Barbería Filo, inicio">
+    <svg viewBox="0 0 120 40" aria-hidden="true"><path d="M4 6h22M4 6v28M4 20h16M38 6v28M52 6v28h20M100 20m-14 0a14 14 0 1 0 28 0a14 14 0 1 0-28 0" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M108 30l8-8" stroke="#b8322a" stroke-width="4.5" stroke-linecap="round"/></svg>
+  </a>
+  <span class="barra-lugar">Laureles · Medellín</span>
+  <a class="btn rojo chico" href="#agenda">Ver cupos</a>
+</header>
+
+<main>
+<!-- ================= INICIO: pasar la máquina ================= -->
+<section class="hero" id="inicio" data-seccion="Inicio" aria-labelledby="titulo">
+  <figure class="hero-cabeza" data-cabeza-despues aria-hidden="true"></figure>
+  <div class="hero-textos">
+    <div class="hero-texto" data-texto-antes>
+      <h1 id="titulo">Tu corte, <span>a tu hora.</span></h1>
+      <p class="hero-sub">Barbería en Laureles. Fade, corte clásico y barba con navaja, desde <b data-desde>$8.000</b>. Mira los cupos libres de hoy y aparta el tuyo con Nico.</p>
+    </div>
+    <div class="hero-texto clon" data-texto-despues aria-hidden="true"></div>
+  </div>
+  <div class="hero-acciones">
+    <a class="btn rojo" href="#agenda">Ver cupos de hoy</a>
+    <button class="btn borde" type="button" data-abrir-chat>Escribirle a Nico</button>
+  </div>
+  <p class="pista" data-pista><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="7" width="10" height="15" rx="3.5" fill="currentColor"/><path d="M6 6h12M7 6V3M10 6V3M13 6V3M16 6V3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span data-pista-texto>Pasa la máquina por el pelo</span></p>
+  <div class="maquina-cursor" data-maquina aria-hidden="true">
+    <svg viewBox="0 0 60 110"><rect x="10" y="22" width="40" height="84" rx="14" fill="#4a6482"/><rect x="8" y="10" width="44" height="16" rx="3" fill="#dfe5ec"/><path d="M10 10V2M17 10V2M24 10V2M31 10V2M38 10V2M45 10V2M51 10V2" stroke="#dfe5ec" stroke-width="3"/><circle cx="30" cy="58" r="5" fill="#b8322a"/><rect x="22" y="78" width="16" height="20" rx="4" fill="#22364d"/></svg>
+  </div>
+</section>
+
+<div class="franja" data-franja data-de="hueso" data-a="noche" aria-hidden="true"></div>
+
+<!-- ================= SERVICIOS: la guarda cambia el resultado ================= -->
+<section class="seccion oscura" id="servicios" data-seccion="Servicios" aria-labelledby="t-servicios">
+  <div class="envoltura servicios">
+    <div class="servicios-cabecera">
+      <h2 id="t-servicios">Escoge el servicio y mira cómo sales.</h2>
+      <p>Precio fijo y el tiempo real que te toma la silla. Sin sorpresas al pagar.</p>
+    </div>
+    <div class="escenario" data-escenario aria-hidden="true">
+      <div class="escenario-capa" data-capa-actual></div>
+      <div class="escenario-capa nueva" data-capa-nueva></div>
+      <div class="barrido" data-barrido>
+        <svg viewBox="0 0 120 60"><rect x="6" y="14" width="108" height="40" rx="14" fill="#4a6482"/><rect x="4" y="4" width="112" height="12" rx="3" fill="#dfe5ec"/><circle cx="60" cy="34" r="5" fill="#b8322a"/></svg>
+      </div>
+    </div>
+    <div class="servicio-panel">
+      <div class="guardas" role="radiogroup" aria-label="Servicio" data-guardas></div>
+      <h3 class="servicio-nombre" data-servicio-nombre>Corte clásico</h3>
+      <p class="servicio-desc" data-servicio-desc></p>
+      <dl class="cifras">
+        <div><dt>Precio</dt><dd class="rodillos" data-precio aria-live="polite"></dd></div>
+        <div><dt>En la silla</dt><dd class="rodillos" data-duracion aria-live="polite"></dd></div>
+      </dl>
+      <a class="btn rojo" href="#agenda" data-ver-cupos>Ver cupos para este servicio</a>
+    </div>
+  </div>
+</section>
+
+<div class="franja" data-franja data-de="noche" data-a="hueso" aria-hidden="true"></div>
+
+<!-- ================= BARBEROS ================= -->
+<section class="seccion clara" id="barberos" data-seccion="Barberos" aria-labelledby="t-barberos">
+  <div class="envoltura">
+    <h2 id="t-barberos">Tres barberos, cada uno con su mano.</h2>
+    <p class="intro">Pasa el mouse o toca a cada uno. Si ya tienes al tuyo, mira solo sus cupos.</p>
+    <div class="barberos" data-barberos></div>
+  </div>
+</section>
+
+<div class="franja" data-franja data-de="hueso" data-a="noche" aria-hidden="true"></div>
+
+<!-- ================= AGENDA: línea del día ================= -->
+<section class="seccion oscura" id="agenda" data-seccion="Cupos" aria-labelledby="t-agenda">
+  <div class="envoltura">
+    <h2 id="t-agenda">Cupos libres <span data-agenda-dia>de hoy</span></h2>
+    <p class="intro">Toca una hora y Nico te la aparta. Solo te pide nombre y celular.</p>
+    <div class="agenda-controles">
+      <div class="dias" role="tablist" aria-label="Día" data-dias></div>
+      <label class="selector">Servicio
+        <select data-agenda-servicio></select>
+      </label>
+    </div>
+    <div class="linea-marco">
+      <div class="linea" data-linea aria-live="polite"><p class="linea-vacia">Buscando cupos…</p></div>
+    </div>
+    <p class="linea-pista" data-linea-pista hidden>Desliza la línea para ver más horas →</p>
+    <div class="agenda-falla" data-agenda-falla hidden>
+      <p>No pudimos traer la agenda en este momento. Escríbenos y te decimos qué hay libre.</p>
+      <a class="btn rojo" data-wa target="_blank" rel="noopener">Escribir por WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<div class="franja" data-franja data-de="noche" data-a="hueso" aria-hidden="true"></div>
+
+<!-- ================= VISÍTANOS: la manzana ================= -->
+<section class="seccion clara" id="visitanos" data-seccion="Visítanos" aria-labelledby="t-visitanos">
+  <div class="envoltura visitanos">
+    <div class="barrio" data-barrio>
+      <div class="barrio-plano" data-plano></div>
+      <p class="barrio-nota" data-barrio-nota></p>
+    </div>
+    <div class="visita-datos">
+      <h2 id="t-visitanos">Estamos en Laureles.</h2>
+      <p class="estado-local" data-estado-local></p>
+      <p class="direccion" data-direccion></p>
+      <table class="horario"><caption class="oculto">Horario</caption><tbody data-horario></tbody></table>
+      <p class="pagos" data-pagos></p>
+      <ul class="politicas" data-politicas></ul>
+    </div>
+  </div>
+</section>
+
+<div class="franja" data-franja data-de="hueso" data-a="noche" aria-hidden="true"></div>
+</main>
+
+<footer class="pie oscura" id="pie" data-seccion="Filo">
+  <div class="envoltura">
+    <svg class="logo-pie" viewBox="0 0 560 200" data-logo-pie role="img" aria-label="Filo">
+      <path d="M30 30 H140 M30 30 V170 M30 98 H118"/>
+      <path d="M190 30 V170"/>
+      <path d="M250 30 V170 H350"/>
+      <path d="M470 100 m-70 0 a70 70 0 1 0 140 0 a70 70 0 1 0 -140 0"/>
+      <path class="corte" d="M500 158 L548 110"/>
+    </svg>
+    <div class="pie-filas">
+      <p data-pie-dir></p>
+      <p><a data-wa target="_blank" rel="noopener">WhatsApp</a></p>
+      <p class="pie-nota">Negocio de demostración: nombre, dirección, precios y WhatsApp son inventados.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Dock: dónde vas + botón principal -->
+<nav class="dock" data-dock aria-label="Secciones">
+  <button class="dock-nombre" type="button" aria-expanded="false" data-dock-boton><span class="dock-ventana"><span class="dock-rollo" data-dock-rollo></span></span></button>
+  <ul class="dock-lista" data-dock-lista hidden></ul>
+  <a class="btn rojo chico" href="#agenda">Agendar</a>
+</nav>
+
+<!-- Chat con Nico -->
+<aside class="chat" data-chat aria-label="Chat con Nico" hidden>
+  <header class="chat-cabeza">
+    <div><b>Nico</b><span data-chat-estado>Agenda de Filo</span></div>
+    <button type="button" class="chat-cerrar" data-cerrar-chat aria-label="Cerrar chat">×</button>
+  </header>
+  <div class="chat-mensajes" data-mensajes></div>
+  <div class="chat-falla" data-chat-falla hidden><a class="btn rojo chico" data-wa target="_blank" rel="noopener">Seguir por WhatsApp</a></div>
+  <form class="chat-form" data-chat-form>
+    <label class="oculto" for="entrada">Mensaje</label>
+    <textarea id="entrada" rows="2" maxlength="1000" placeholder="Escribe aquí…" data-entrada></textarea>
+    <button class="btn rojo chico" type="submit">Enviar</button>
+  </form>
+</aside>
+
+<script type="importmap">{ "imports": { "three": "https://unpkg.com/three@0.170.0/build/three.module.min.js" } }</script>
+<script type="module" src="pagina.js"></script>
+</body>
+</html>

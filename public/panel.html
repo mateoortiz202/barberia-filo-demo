@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Panel del barbero · Barbería Filo</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💈</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="panel.css">
+</head>
+<body class="panel">
+
+<header class="barra">
+  <a class="logo" href="/"><span class="poste" aria-hidden="true"></span>FILO<small>PANEL</small></a>
+  <div class="navegar">
+    <button class="btn borde" id="anterior" aria-label="Día anterior">←</button>
+    <button class="btn borde" id="hoy">Hoy</button>
+    <button class="btn borde" id="siguiente" aria-label="Día siguiente">→</button>
+    <h1 id="titulo-fecha">…</h1>
+  </div>
+  <span class="en-vivo" id="en-vivo">● En vivo</span>
+</header>
+
+<!-- Clave del panel -->
+<form id="acceso" class="acceso" hidden>
+  <h2>Panel del barbero</h2>
+  <p>Ingresa la clave del panel.</p>
+  <input id="clave" type="password" autocomplete="current-password" placeholder="Clave">
+  <p class="error" id="error-clave"></p>
+  <button class="btn">Entrar</button>
+</form>
+
+<main id="contenido" hidden>
+  <section class="resumen" id="resumen"></section>
+  <section class="leyenda">
+    <span><i class="c-whatsapp"></i>WhatsApp</span>
+    <span><i class="c-web"></i>Chat web (IA)</span>
+    <span><i class="c-formulario"></i>Formulario web</span>
+    <span><i class="c-local"></i>En el local</span>
+  </section>
+  <section class="agenda" id="agenda"></section>
+</main>
+
+<script src="panel.js"></script>
+</body>
+</html>

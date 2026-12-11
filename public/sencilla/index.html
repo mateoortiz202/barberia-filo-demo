@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Barbería Filo · Medellín</title>
+  <meta name="description" content="Barbería en Laureles, Medellín. Agenda tu corte en segundos por la web o por WhatsApp.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💈</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="barra">
+  <a class="logo" href="#inicio"><span class="poste" aria-hidden="true"></span><span id="logo-nombre">FILO</span><small>BARBERÍA</small></a>
+  <nav>
+    <a href="#servicios">Servicios</a>
+    <a href="#barberos">Barberos</a>
+    <a href="#visitanos">Visítanos</a>
+  </nav>
+  <button class="btn" data-reservar>Reservar</button>
+</header>
+
+<main>
+  <!-- Portada -->
+  <section class="hero" id="inicio">
+    <div class="hero-texto">
+      <p class="sello">Laureles · Medellín</p>
+      <h1 id="eslogan">Tu corte, a tu hora.</h1>
+      <p class="sub">Agenda en segundos aquí o por WhatsApp con <b>Nico</b>, nuestro asistente. Sin llamadas, sin filas, sin "¿a qué hora hay espacio?".</p>
+      <div class="acciones">
+        <button class="btn grande" data-reservar>Reservar cita</button>
+        <button class="btn borde grande" id="abrir-chat-hero">💬 Escríbele a Nico</button>
+      </div>
+      <ul class="datos-rapidos">
+        <li><b>24/7</b> agenda abierta</li>
+        <li><b>3</b> barberos</li>
+        <li><b id="desde-precio">$8.000</b> desde</li>
+      </ul>
+    </div>
+    <div class="hero-arte" aria-hidden="true">
+      <svg viewBox="0 0 400 420" class="ilustracion">
+        <defs>
+          <linearGradient id="metal" x1="0" x2="1"><stop offset="0" stop-color="#e9d3a2"/><stop offset=".5" stop-color="#c8a25c"/><stop offset="1" stop-color="#8f6d33"/></linearGradient>
+          <pattern id="rayas" width="40" height="40" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)">
+            <rect width="40" height="40" fill="#f3ead8"/><rect width="13" height="40" fill="#b23a2b"/><rect x="20" width="13" height="40" fill="#1f3a5f"/>
+          </pattern>
+        </defs>
+        <circle cx="210" cy="210" r="175" fill="#1d1d1d" stroke="#2c2c2c" stroke-width="2"/>
+        <!-- poste de barbería -->
+        <rect x="60" y="70" width="46" height="250" rx="23" fill="url(#rayas)" class="poste-giro"/>
+        <rect x="52" y="52" width="62" height="26" rx="10" fill="url(#metal)"/>
+        <rect x="52" y="314" width="62" height="26" rx="10" fill="url(#metal)"/>
+        <!-- tijeras -->
+        <g transform="translate(230 210) rotate(-30)">
+          <rect x="-8" y="-150" width="16" height="140" rx="8" fill="url(#metal)" transform="rotate(10)"/>
+          <rect x="-8" y="-150" width="16" height="140" rx="8" fill="url(#metal)" transform="rotate(-10)"/>
+          <circle r="11" fill="#141414" stroke="#c8a25c" stroke-width="4"/>
+          <circle cx="-30" cy="55" r="30" fill="none" stroke="url(#metal)" stroke-width="12"/>
+          <circle cx="30" cy="55" r="30" fill="none" stroke="url(#metal)" stroke-width="12"/>
+        </g>
+        <!-- navaja -->
+        <g transform="translate(250 330) rotate(-12)">
+          <rect x="-95" y="-11" width="120" height="22" rx="6" fill="#2a2a2a" stroke="#c8a25c" stroke-width="2"/>
+          <path d="M25 -11 h70 q12 0 12 11 q0 11 -12 11 h-70 z" fill="#d9d9d9"/>
+        </g>
+      </svg>
+    </div>
+  </section>
+
+  <!-- Servicios -->
+  <section class="seccion" id="servicios">
+    <p class="sello">Servicios</p>
+    <h2>Lo que hacemos bien</h2>
+    <div class="servicios" id="lista-servicios"></div>
+  </section>
+
+  <!-- Barberos -->
+  <section class="seccion" id="barberos">
+    <p class="sello">El equipo</p>
+    <h2>Elige a tu barbero</h2>
+    <div class="barberos" id="lista-barberos"></div>
+  </section>
+
+  <!-- Visítanos -->
+  <section class="seccion visitanos" id="visitanos">
+    <div>
+      <p class="sello">Visítanos</p>
+      <h2>Horario y ubicación</h2>
+      <p class="direccion" id="direccion"></p>
+      <p class="pagos" id="pagos"></p>
+      <ul class="politicas" id="politicas"></ul>
+    </div>
+    <table class="horario" id="horario" aria-label="Horario de atención"></table>
+  </section>
+</main>
+
+<footer class="pie">
+  <span><b>Barbería Filo</b> · Demo de agendamiento con IA (web + WhatsApp). Negocio ficticio.</span>
+  <a href="/panel.html">Panel del barbero →</a>
+</footer>
+
+<!-- Chat con Nico -->
+<button id="abrir-chat" aria-label="Abrir chat con Nico">💬</button>
+<div id="chat" role="dialog" aria-label="Chat con Nico">
+  <div class="chat-cabeza">
+    <div class="avatar">💈</div>
+    <div><b>Nico</b><small id="chat-estado">Asistente de Filo · agenda en segundos</small></div>
+    <button class="cerrar" id="cerrar-chat" aria-label="Cerrar chat">✕</button>
+  </div>
+  <div id="mensajes" aria-live="polite"></div>
+  <div class="rapidas" id="rapidas"></div>
+  <form id="form-chat">
+    <input id="entrada" placeholder="Ej: ¿tienes turno mañana a las 4?" autocomplete="off" maxlength="1000">
+    <button class="enviar" aria-label="Enviar">➤</button>
+  </form>
+</div>
+
+<!-- Reserva sin IA (formulario por pasos) -->
+<div id="velo"></div>
+<div id="reserva" role="dialog" aria-label="Reservar cita" hidden>
+  <div class="reserva-cabeza">
+    <b>Reservar cita</b>
+    <ol class="pasos" id="pasos"><li>Servicio</li><li>Barbero</li><li>Día y hora</li><li>Tus datos</li></ol>
+    <button class="cerrar" id="cerrar-reserva" aria-label="Cerrar">✕</button>
+  </div>
+  <div class="reserva-cuerpo" id="reserva-cuerpo"></div>
+  <div class="reserva-pie">
+    <button class="btn borde" id="atras">← Atrás</button>
+    <span id="resumen"></span>
+  </div>
+</div>
+
+<div id="toast" role="status"></div>
+<script src="app.js"></script>
+</body>
+</html>
