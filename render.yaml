@@ -1,0 +1,23 @@
+# Despliegue en Render (plan gratis) con "New > Blueprint".
+# Las claves (GROQ_API_KEY, PANEL_CLAVE) se escriben en el panel de Render al crear el servicio; nunca aquí.
+# Nota: en el plan gratis el disco se borra al reiniciar, así que la agenda vuelve a las citas de ejemplo.
+services:
+  - type: web
+    name: barberia-filo-demo
+    runtime: node
+    plan: free
+    region: oregon
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/negocio
+    envVars:
+      - key: NODE_VERSION
+        value: 22.16.0
+      - key: IA
+        value: groq
+      - key: TRUST_PROXY
+        value: "1"
+      - key: GROQ_API_KEY
+        sync: false
+      - key: PANEL_CLAVE
+        sync: false
